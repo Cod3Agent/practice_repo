@@ -1,7 +1,7 @@
-    # This is a file to help me better myself on everything python related
-    # To uncomment different lines, highlight them and use cmd + / on mac and ctrl + / on windows
-    # I am building everything you see from scratch without looking up answers, but I am following Python Crash Course 3rd edition
-#_____________________________________________________________________________________________________________
+#     This is a file to help me better myself on everything python related
+#     To uncomment different lines, highlight them and use cmd + / on mac and ctrl + / on windows
+#     I am building everything you see from scratch without looking up answers, but I am following Python Crash Course 3rd edition
+# _____________________________________________________________________________________________________________
 # list1 = ["Dad", "Alex Hormozi", "Mark Zuckerberg"]
 
 # print("I have found a bigger dinner table everyone!!")
@@ -19,7 +19,7 @@
 
 # print("Unfortunately I can now only invite two people to the event now.")
 
-#l ist1.pop()
+# l ist1.pop()
 # list1.pop()
 # list1.pop()
 # list1.pop()
@@ -32,7 +32,7 @@
 # del list1[0]
 # print(list1)
 
-    # This is the second list, where I am learning how to sort.
+#     This is the second list, where I am learning how to sort.
 # list2 = ['Ireland', 'Japan', 'Italy', 'Germany', 'Colorado']
 
 # print(list2)
@@ -40,7 +40,7 @@
 # list2.sort(reverse=True)
 # print(list2)
 
-    # Here I will use the first list.
+#     Here I will use the first list.
 # print(f"I am inviting {len(list1)} people to dinner.")
 
 
@@ -71,7 +71,7 @@
 # print(f"The original length of my list was {length1} items long. Now it is {length2} items long.")
 
 
-    # Working with loops
+#     Working with loops
 
 # magicians = ['alice', 'david', 'carolina']
 # for magician in magicians:
@@ -106,7 +106,7 @@
 # cubed =[value**3 for value in range(1,11)]
 # print(cubed)
 
-    # Working with slicing
+#     Working with slicing
 # print(f"The first three items in this list are: \n")
 # for num in cubed[:3]:
 #     print(num)
@@ -134,7 +134,7 @@
 # tuplefood = ('ham', 'mac', 'chicken', 'steak', 'rib')
 # for food in tuplefood:
 #     print(food)
-    # example of what will throw an error for tuples
+#     example of what will throw an error for tuples
 # tuplefood[0] = 'crab' will have a TypeError
 
 
@@ -191,7 +191,7 @@
 #     print("You really like bananas!")
 
 # hello_admin = ['xmoore','smnoore','jbryant','wmoore','admin']
-    # this will priint out the last else block | hello_admin = []
+#     this will priint out the last else block | hello_admin = []
 # if hello_admin:
 #     for user in hello_admin:
 #         if user == 'admin':
@@ -275,7 +275,7 @@
 #         print(f"{name}, please take our poll!")
 
 
-    # Making a dictionary inside a list and looping through to output a person name and then their information
+#     Making a dictionary inside a list and looping through to output a person name and then their information
 # people = [
 # {'first_name':'Skylar', 'last_name':'Moore', 'Age':'25', 'City':'Beattyville',},
 # {'first_name':'Wendi', 'last_name':'Moore', 'Age':'55', 'City':'Beattyville',},
@@ -286,7 +286,7 @@
 #     print(f"This is everything else about this person:\n \tlast name: {person['last_name']} \n \tage: {person['Age']} \n \tcity: {person['City']}")
 
 
-    # making several dictionaries about pets
+#     making several dictionaries about pets
 # pets = [
 #     {'animal':'dog', 'owner name':'john'},
 #     {'animal':'cat', 'owner name':'jill'},
@@ -307,7 +307,7 @@
 #     for place in places:
 #         print(f"{place}")
 
-    # making a dictionary that stores peoples favorite numbers using a list
+#     making a dictionary that stores peoples favorite numbers using a list
 # fav_num = {
 #     'skylar':[1, 2, 3],
 #     'wendi':[4, 8, 24],
@@ -318,7 +318,7 @@
 #     for number in numbers:
 #         print(number)
 
-    # making a dictionary of cities that nests another dictionary in the values for facts about that city
+#     making a dictionary of cities that nests another dictionary in the values for facts about that city
 # cities = {
 #     'Beattyville':{'country':'united states', 'population': 5000, 'fun_fact': 'two stop lights exist in this town'},
 #     'Owsley':{'country':'united states', 'population': 3000, 'fun_fact': 'One of Americas poorest towns'},
@@ -330,3 +330,18 @@
 #     country = information['country']
 #     fun_fact = information['fun_fact']
 #     print(f"The population is {population}.\n The country is in is {country}. \n A fun fact about it is {fun_fact}.")
+
+
+
+#   this is me making sure that I can use input the right way
+# prompt = "This is the prompt telling you to input a number of your choice."
+# answer = input(prompt)
+# print(answer)
+
+# car_prompt = "What kind of car would you like to rent? "
+# car = input(car_prompt)
+# print(f"I'll see if I can find you a {car}.")
+
+prompt = "How many people are in your dinner group? "
+group_size = input(prompt)
+group_size = int(group_size)
