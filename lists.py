@@ -342,10 +342,19 @@
 # car = input(car_prompt)
 # print(f"I'll see if I can find you a {car}.")
 
-prompt = "How many people are in your dinner group? "
-group_size = input(prompt)
-group_size = int(group_size)
-if group_size > 8:
-    print("Your party will have to wait for a table.")
-else:
-    print("You're table is ready!")
+# prompt = "How many people are in your dinner group? "
+# group_size = input(prompt)
+# group_size = int(group_size)
+# if group_size > 8:
+#     print("Your party will have to wait for a table.")
+# else:
+#     print("You're table is ready!")
+
+# number_prompt = "Please enter a number to see if it is divisable by ten: "
+# number = input(number_prompt)
+# number = int(number)
+# if number % 10 == 0:
+#     print(f"{number} is divisable by ten!")
+# else:
+#     print(f"{number} is not divisable by ten!")
+
