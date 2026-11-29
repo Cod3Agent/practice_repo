@@ -345,3 +345,7 @@
 prompt = "How many people are in your dinner group? "
 group_size = input(prompt)
 group_size = int(group_size)
+if group_size > 8:
+    print("Your party will have to wait for a table.")
+else:
+    print("You're table is ready!")
