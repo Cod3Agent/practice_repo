@@ -358,3 +358,58 @@
 # else:
 #     print(f"{number} is not divisable by ten!")
 
+# toppings = ['pepperoni', 'cheese', 'salami']
+# topping = ""
+# while topping != "quit":
+#     topping = input("Enter and submit your toppings one by one until you are done, then enter quit:")
+#     if topping != "quit" and topping in toppings:
+#         print(f"{topping} has been added to your pizza!")
+#     elif topping not in toppings and topping != "quit":
+#         print(f"I'm sorry, we don't have {topping} in our topppings.")
+#     else:
+#         break
+
+
+
+
+# active = True
+# while active:
+#     age = input("What is your age?")
+#     if age == 'quit':
+#         active = False
+#     elif int(age) < 3:
+#         print("Your ticket is free!")
+#     elif 3 <= int(age) <= 12:
+#         print("You're ticket is 10 dollars.")
+#     else:
+#         print("You're ticket is 15 dollars.")
+
+
+
+# sandwich_orders = ['italian','meatball','super meat','pastrami']
+# finished_sandwiches = []
+# print("We are all out of pastrami.")
+# while 'pastrami' in sandwich_orders:
+#     sandwich_orders.remove('pastrami')
+# while sandwich_orders:
+#     finished_sandwich = sandwich_orders.pop()
+#     print(f"I made your {finished_sandwich} sandwich.")
+#     finished_sandwiches.append(finished_sandwich)
+# print(f"The finished sandwiches are {finished_sandwiches}.")
+
+
+answers = {}
+polling_active = True
+while polling_active:
+    name = input('What is your name?: ')
+    favorite_place = input('What is your dream place to visit?: ')
+
+    answers[name] = favorite_place
+    repeat = input('Would you like to let anyone else take your poll?')
+
+    if repeat == 'no':
+        polling_active = False
+
+for name, favorite_place in answers.items():
+    print(f"{name}'s dream place is {favorite_place}!")
+
