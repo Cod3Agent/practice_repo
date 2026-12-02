@@ -398,18 +398,44 @@
 # print(f"The finished sandwiches are {finished_sandwiches}.")
 
 
-answers = {}
-polling_active = True
-while polling_active:
-    name = input('What is your name?: ')
-    favorite_place = input('What is your dream place to visit?: ')
+# answers = {}
+# polling_active = True
+# while polling_active:
+#     name = input('What is your name?: ')
+#     favorite_place = input('What is your dream place to visit?: ')
 
-    answers[name] = favorite_place
-    repeat = input('Would you like to let anyone else take your poll?')
+#     answers[name] = favorite_place
+#     repeat = input('Would you like to let anyone else take your poll?')
 
-    if repeat == 'no':
-        polling_active = False
+#     if repeat == 'no':
+#         polling_active = False
 
-for name, favorite_place in answers.items():
-    print(f"{name}'s dream place is {favorite_place}!")
+# for name, favorite_place in answers.items():
+#     print(f"{name}'s dream place is {favorite_place}!")
 
+# def display_message():
+#     """Telling everyone what I am learning in this chapter."""
+#     print("I am learning about functions and how to effectively use them.")
+
+# display_message()
+
+
+
+# def favorite_book(title):
+#     print(f"My favorite book is {title.title()}.")
+
+# favorite_book('Charlie Bone')
+
+
+
+# def make_shirt(display = 'I love python', size = 'large'):
+#     print(f"The size of the shirt will be {size}, and will display {display}.")
+
+# make_shirt(size = 'medium')
+
+
+# def describe_city(city, country = 'USA'):
+#     """Talk about your city"""
+#     print(f"{city} is in {country}.")
+
+# describe_city('Beattyville', 'Uragwa')
