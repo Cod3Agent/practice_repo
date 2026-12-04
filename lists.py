@@ -439,3 +439,36 @@
 #     print(f"{city} is in {country}.")
 
 # describe_city('Beattyville', 'Uragwa')
+
+# def city_country(city, country):
+#     """Printing a simple sentence"""
+#     country_city = f"{city}, {country}"
+#     return country_city
+
+# print(city_country('beattyville', 'USA'))
+
+def make_album(artist_name, album_title, make_album = None):
+    """a function making an album"""
+    artist_info = {'person': artist_name, 'album': album_title}
+    if make_album:
+        # this creates a key value pair in the dictionary if the variable make_album is True (not-empty)
+        artist_info['make_album'] = make_album
+    return(artist_info)
+
+while True:
+    print("Please enter an artist's name and album.")
+    print("Enter q at any time to quit.")
+
+    art_name = input("Artist's name: ")
+    if art_name == 'q':
+        break
+
+    art_album = input("Artist's album: ")
+    if art_album == 'q':
+        break
+    print(make_album(art_name, art_album))
+
+    
+
+
+
